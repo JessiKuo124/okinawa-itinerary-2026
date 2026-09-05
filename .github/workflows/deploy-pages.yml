@@ -1,4 +1,5 @@
 name: Deploy itinerary to GitHub Pages
+# Static itinerary deployment; this workflow runs whenever the main branch changes.
 
 on:
   push:
